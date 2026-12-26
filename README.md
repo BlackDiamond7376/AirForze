@@ -21,20 +21,52 @@ The hand-tracking and voice models download automatically on the first run.
 At the top of `Drawing.py`, set `CAMERA` (usually 0 for a webcam), `MIC` (`None` for the default mic)
 and, only if you stream from a phone, `PHONE_URL`.
 
-## Controls
-| Action | How |
+## Hand controls
+| Do this | What happens |
 |---|---|
-| Draw | Pinch in empty space |
-| Move / throw | Pinch a shape, let go while moving |
-| Resize and rotate | Pinch one shape with both hands |
-| Clone | Two fingers on a shape |
-| Laser | Point your index finger |
-| Delete | Drop on the BIN |
+| Pinch in empty space | Draw in 3D (move your hand nearer or farther for depth) |
+| Pinch a shape | Grab and move it |
+| Pinch one shape with both hands | Resize and rotate |
+| Let go while moving | Throw |
+| Drop or draw a shape across a higher one | Hook and hang |
+| Drop a shape on the BIN | Delete |
+| Two fingers on a shape | Clone |
+| Index finger only | Laser that cuts shapes and ropes |
+| Pinch a colour circle | Change colour |
+| Open hand, with magnet or repel on | Pull or push shapes |
+| Fist, with magnet on (one hand) | Blast shapes away |
 
-**Voice:** circle, square, triangle, star, heart, line, cube, pyramid, sphere, rain, clear, undo,
-black hole, lightning, explode. Add "on" or "off" to magnet, repel, gravity, spin, solid, rope or hologram.
+In rope mode, pinch a shape and drag to another shape, or to empty space to hang it from a nail.
 
-**Keys:** H shows help, Q quits.
+## Voice commands
+| Say | What happens |
+|---|---|
+| circle, square, triangle, star, heart, line | Add a shape |
+| cube, pyramid, sphere | Add a 3D shape |
+| rain | Drop a shower of circles |
+| blue, pink, green, orange, red, white, rainbow | Choose a colour |
+| bigger, smaller, pin, delete | Change the shape at your hand or a recent one |
+| clear, undo, redo | Edit |
+| black hole, lightning, explode, cut ropes | One-time powers |
+| magnet / repel on or off | Force powers |
+| gravity / zero gravity / slow motion on or off | Physics |
+| rope / spin / solid / hologram on or off | Modes |
+| spin slow, spin normal, spin fast | Spin speed |
+| save photo, help, next camera, front view, close program | App |
+
+## Keyboard
+| Key | Action |
+|---|---|
+| O, 1 2 3 | Spin on/off, spin speed |
+| G, V, T | Gravity, zero gravity, slow motion |
+| M, E, B, U | Magnet, repel, black hole, lightning |
+| R, X, F | Rope mode, cut ropes, pin |
+| A, D | Hologram, solid |
+| [ ] | Brush size |
+| Z, Y, C | Undo, redo, clear |
+| J L I K, 0 | Tilt view, reset view and depth |
+| S, H, Q | Save photo, help, quit |
+| N, P | Next camera, phone stream |
 
 ## Credits
 Made by Kartavya, with help from Claude (AI) for the code.
