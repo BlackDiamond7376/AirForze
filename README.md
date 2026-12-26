@@ -69,4 +69,4 @@ In rope mode, pinch a shape and drag to another shape, or to empty space to hang
 | N, P | Next camera, phone stream |
 
 ## Credits
-Made by Kartavya, with help from Claude (AI) for the code.
+Made by Kartavya Gupta ,A curious teen.
